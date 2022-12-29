@@ -4,4 +4,4 @@ Cheat Engine is a useful tool to view and edit your RAM data. It can help us to 
 
 How to use: <https://www.bilibili.com/video/BV13R4y1E7iz/>.
 
-You can download the tutorial video [here](https://github.com/xcx0902/Local-florr-with-CE/raw/main/pic/tutorial.mp4).
+You can download the tutorial video [here](https://github.com/xcx0902/Local-florr-with-CE/raw/main/pic/tutorial.mp4) or [here](https://gitee.com/xcx0902/Local-florr-with-CE/raw/main/pic/tutorial.mp4).
